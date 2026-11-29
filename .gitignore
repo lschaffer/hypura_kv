@@ -1,0 +1,39 @@
+/target
+**/*.rs.bk
+*.pdb
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Model files (too large for git)
+*.gguf
+*.safetensors
+*.onnx
+*.bin
+
+# Test model downloads
+/test-models/
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# Benchmark results
+benchmarks/results/*
+!benchmarks/results/.gitkeep
+
+# Build outputs
+/dist/
+mac-app/Hypura
+
+# Temporary / Scratch
+nohup.out
+.tests/
+test_*.rs
+
+# Docs screenshots and scratch logs
+docs/*.png
+docs/*.txt
+docs/client_log.txt
